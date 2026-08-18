@@ -2,8 +2,6 @@
 
 *(analytika zákazníckych požiadaviek a dodržiavania SLA)*
 
-> Tento priečinok obsahuje zadanie a reálne dáta.
-
 ## Biznis scenár
 
 Spoločnosť prijíma zákaznícke požiadavky cez viacero kanálov (email, chat, telefón,
@@ -65,6 +63,8 @@ stiahnutý z verejného GitHub mirroru.
 | Súbor | Zdroj | Popis | Riadky |
 |---|---|---|---|
 | `data/raw/customer_support_tickets.csv` | [julialaskar/Customer-Support-Ticket-Analysis](https://github.com/julialaskar/Customer-Support-Ticket-Analysis) (pôvodne [Kaggle: suraj520/customer-support-ticket-dataset](https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset)) | Zákaznícke tikety s kanálom, prioritou, typom, časom prvej odpovede, časom vyriešenia a CSAT hodnotením | 8 469 |
+
+**Doplnené: súbory agents.csv, sla_rules.csv, ticket_agent_assignment.csv vygenerované pomocou AI.**
 
 ### Stĺpce
 `Ticket ID, Customer Name, Customer Email, Customer Age, Customer Gender,

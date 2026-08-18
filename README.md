@@ -1,4 +1,4 @@
-# Variant 4 — Customer Support SLA Analytics
+# Customer Support SLA Analytics
 
 *(analytika zákazníckych požiadaviek a dodržiavania SLA)*
 
